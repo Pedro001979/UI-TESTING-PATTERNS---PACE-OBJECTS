@@ -1,0 +1,15 @@
+{
+  "name": "cy-pageobjects",
+  "version": "1.0.0",
+  "description": "Exempo de pageObjects",
+  "license": "ISC",
+  "author": "PedroRicardo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run"
+  },
+  "dependencies": {
+    "cypress": "^15.9.0"
+  }
+}
